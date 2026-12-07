@@ -4,7 +4,7 @@
 
 ---
 
-### 👨‍💻 Tentang Saya / About Me
+### 👨‍💻 About Me
 
 Halo! Saya **Angga Aditya Saputra**, mahasiswa **Teknik Informatika** di **Universitas Sains Al-Qur'an (UNSIQ)**. Saya memiliki ketertarikan mendalam pada dunia **teknologi** dan **Full-Stack Development**, serta senang merancang dan membangun solusi digital yang fungsional dari sisi *frontend* hingga *backend*.
 
