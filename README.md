@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Angga+Aditya+Saputra+%F0%9F%91%8B;Informatics+Engineering+Student+at+UNSIQ;Tech+Enthusiast+%26+Full-Stack+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Angga+Aditya+Saputra+%F0%9F%91%8B;Informatics+Engineering+Student;Tech+Enthusiast+%26+Full-Stack+Developer" alt="Typing SVG" />
 </p>
 
 ---
@@ -44,12 +44,12 @@ Hi! I'm **Angga Aditya Saputra**, an **Informatics Engineering** student at **Un
 ### 📈 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_ANDA&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB_ANDA&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Acenzio&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acenzio&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME_GITHUB_ANDA&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Acenzio&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -57,5 +57,5 @@ Hi! I'm **Angga Aditya Saputra**, an **Informatics Engineering** student at **Un
 ### 📫 Connect With Me
 
 - **Location:** Wonosobo, Central Java, Indonesia
-- **LinkedIn / Portfolio:** Add your link here
-- **Business / Org:** `@YOUR_BUSINESS_USERNAME` *(optional)*
+- **LinkedIn / Portfolio:** https://www.linkedin.com/in/angga-aditya-saputra-76228a42b/
+- **Business / Org:** anggaadityasp99@gmail.com
