@@ -8,10 +8,10 @@
 
 Hi! I'm **Angga Aditya Saputra**, an **Informatics Engineering** student at **Universitas Sains Al-Qur'an (UNSIQ)**. I have a strong passion for **technology** and **Full-Stack Development**, enjoying the process of designing, building, and shipping reliable software from frontend interfaces to backend logic and databases.
 
-- 🎓 **Education:** Informatics Engineering Undergraduate — Universitas Sains Al-Qur'an
-- 💻 **Core Focus:** Full-Stack Web & Mobile Application Development
-- 🧠 **Interests:** Software architecture, clean UI/UX, practical automation, and AI-assisted development
-- 🤝 **Open For:** Freelance projects, collaborative builds, internships, and tech communities
+-  **Education:** Informatics Engineering Undergraduate — Universitas Sains Al-Qur'an
+-  **Core Focus:** Full-Stack Web & Mobile Application Development
+-  **Interests:** Software architecture, clean UI/UX, practical automation, and AI-assisted development
+-  **Open For:** Freelance projects, collaborative builds, internships, and tech communities
 
 ---
 
